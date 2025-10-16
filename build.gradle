@@ -30,7 +30,7 @@ test {
     }
 }
 
-// ✅ updated Allure configuration for plugin 3.x
+// Allure configuration for plugin 3.x
 allure {
     adapter {
         aspectjWeaver.set(true)

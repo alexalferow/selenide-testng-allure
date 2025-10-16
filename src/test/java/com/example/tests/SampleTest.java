@@ -3,6 +3,7 @@ package com.example.tests;
 import com.example.base.BaseTest;
 import com.codeborne.selenide.*;
 import org.testng.Assert;
+import io.qameta.allure.Step;
 import org.testng.annotations.Test;
 
 import static com.codeborne.selenide.Selenide.*;
@@ -12,6 +13,7 @@ import static com.codeborne.selenide.ScrollIntoViewOptions.Block.*;
 
 public class SampleTest extends BaseTest {
     @Test(description = "Search for QA on IMDb and verify title and cast details")
+    @Step("IMDb search and verify second result")
     public void imdbSearchAndVerifySecondResult() {
 
         open("https://www.imdb.com/");

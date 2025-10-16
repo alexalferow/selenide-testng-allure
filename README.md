@@ -10,4 +10,4 @@
 
 # open generated report
 
-build/reports/allure-report/index.html
+./gradlew allureServe
